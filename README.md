@@ -51,7 +51,7 @@
   <img src="./assets/ripple.svg" width="480" alt="" />
 </p>
 
-<details align="center">
+<details align="center" open>
   <summary>GitHub Stats</summary>
   <p align="center">
     <picture>
