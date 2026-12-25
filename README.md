@@ -22,9 +22,9 @@
 </p>
 
 <p align="center">
-  <img src="./assets/home.svg" width="20" align="middle" alt="" />&nbsp;<a href="https://tada-zako.top/">Homepage</a>
+  <img src="./assets/home.svg" width="20" align="top" alt="" />&nbsp;<a href="https://tada-zako.top/">Homepage</a>
   &emsp;✧&emsp;
-  <img src="./assets/journal.svg" width="20" align="middle" alt="" />&nbsp;<a href="https://blog.tada-zako.top/">Blog</a>
+  <img src="./assets/journal.svg" width="20" align="top" alt="" />&nbsp;<a href="https://blog.tada-zako.top/">Blog</a>
 </p>
 
 <p align="center">
