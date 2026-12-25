@@ -1,40 +1,70 @@
 <p align="center">
-    <img height="400" align="center" src="./assets/Kochiya-Sanae-ascii.png" alt="tada-zako" />
+  <img src="./assets/shoal.svg" width="15%" align="middle" alt="" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/CatIdle-lite.webp" />
+    <img src="./assets/CatIdle.webp" align="middle" alt="蓝紫发的猫娘托着脸，耳朵轻轻一抖，朝你眨眼坏笑" />
+  </picture>
+  <img src="./assets/stardust.svg" width="15%" align="middle" alt="龙龙写代码，猫盯着雑魚 (´･ω･`)" />
 </p>
-
-<h1 align="center">
-  Hi, I'm <a href="https://tada-zako.top" target="_blank">tada-zako</a>!
-</h1>
-
-<h3 align="center">
-  Welcome to my GitHub profile~ OwO
-</h3>
-
----
 
 <p align="center">
-    <img height="200" src="./profile/stats.svg" alt="tada-zako's GitHub stats" />
-    <img height="200" src="./profile/top-langs.svg" alt="tada-zako's top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/signature-dark.svg" />
+    <img src="./assets/signature.svg" width="310" alt="ただ_雑魚 · tada-zako" />
+  </picture>
 </p>
+
+<p align="center">
+  <b>
+    ただ_雑魚 desu... (´･ω･`)<br />
+    <sub>Software · AI Agents · Backend Architecture</sub>
+  </b>
+</p>
+
+<p align="center">
+  <img src="./assets/home.svg" width="20" align="middle" alt="" />&nbsp;<a href="https://tada-zako.top/">Homepage</a>
+  &emsp;✧&emsp;
+  <img src="./assets/journal.svg" width="20" align="middle" alt="" />&nbsp;<a href="https://blog.tada-zako.top/">Blog</a>
+</p>
+
+<p align="center">
+  <img src="./assets/musings.svg" width="560" alt="碎碎念 / Musings" />
+</p>
+
+<div align="center">
 
 <p align="center">
   <i>
-    “ 只是条<b>ただ_雑魚</b>，这里目前还空荡荡的，还什么都没有哦... (´･ω･`) ”
+    这里目前还空荡荡的，还什么都没有哦~~~
   </i>
   <br />
+  <sub>
   <font color="#8b949e">
-    只是在尽可能地“建设”中，希望有生之年，这里能稍微产生那么一点点意义吧？
+    只是在尽可能地“建设”中...希望这里能产生一点点意义吧？
   </font>
+  </sub>
 </p>
+
+</div>
 
 <p align="center">
-  ❤️ <i>I'm currently working on Software, AI Agents, and Backend Architecture.</i>
+  <img src="./assets/ripple.svg" width="480" alt="" />
 </p>
 
----
+<details align="center">
+  <summary>GitHub Stats</summary>
+  <p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+      <img src="./profile/stats.svg" width="342" alt="GitHub 公开活动统计" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+      <img src="./profile/top-langs.svg" width="342" alt="非复刻公开仓库的常用语言" />
+    </picture>
+  </p>
+</details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/github-snake.svg" />
-  <img alt="github-snake" src="./profile/github-snake.svg" />
-</picture>
+<p align="center">
+  <img src="./assets/tide.svg" width="100%" alt="「潮汐」" />
+</p>

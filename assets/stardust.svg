@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 300" fill="none">
+  <defs>
+    <path id="star" d="M0-12Q1-1 9 0 1 1 0 12-1 1-9 0-1-1 0-12Z"/>
+  </defs>
+  <g stroke="#979bd8" stroke-width="1.8" stroke-linecap="round">
+    <path d="M151 53Q116 48 76 96" stroke-dasharray="1 7" opacity=".7"/>
+    <circle cx="46" cy="195" r="3"/>
+    <circle cx="64" cy="220" r="5.5"/>
+  </g>
+  <g transform="translate(56 117) rotate(11)">
+    <path d="M0-24 6-6 22 0 6 6 0 24-6 6-22 0-6-6Z" fill="#fae1a3"/>
+    <path d="M0 0 6-6 22 0 6 6Z" fill="#f7b2cb"/>
+    <path d="M0 0 6 6 0 24-6 6Z" fill="#94d6e2"/>
+    <path d="M0 0-6 6-22 0-6-6Z" fill="#b8a4e8"/>
+    <path d="M0-24 6-6 22 0 6 6 0 24-6 6-22 0-6-6Z" stroke="#979bd8" stroke-linejoin="round" stroke-width="1.8"/>
+  </g>
+  <use href="#star" fill="#aaa9e4" transform="translate(43 49) scale(.67)"/>
+  <use href="#star" fill="#a8a0da" transform="translate(103 178) scale(1.18)"/>
+  <use href="#star" fill="#efa1bc" transform="translate(120 161) scale(.52)"/>
+  <circle cx="109" cy="239" r="2.6" fill="#ecadbd"/>
+  <circle cx="87" cy="135" r="2" fill="#edb37b"/>
+</svg>

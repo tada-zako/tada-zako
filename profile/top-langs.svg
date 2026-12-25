@@ -1,239 +1,46 @@
-
-      <svg
-        width="320"
-        height="165"
-        viewBox="0 0 320 165"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        role="img"
-        aria-labelledby="descId"
-      >
-        <title id="titleId"></title>
-        <desc id="descId"></desc>
-        <style>
-          .header {
-            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #006AFF;
-            animation: fadeInAnimation 0.8s ease-in-out forwards;
-          }
-          @supports(-moz-appearance: auto) {
-            /* Selector detects Firefox */
-            .header { font-size: 15.5px; }
-          }
-          
-    @keyframes slideInAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: calc(100%-100px);
-      }
-    }
-    @keyframes growWidthAnimation {
-      from {
-        width: 0;
-      }
-      to {
-        width: 100%;
-      }
-    }
-    .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #417E87;
-    }
-    @supports(-moz-appearance: auto) {
-      /* Selector detects Firefox */
-      .stat { font-size:12px; }
-    }
-    .bold { font-weight: 700 }
-    .lang-name {
-      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #417E87;
-    }
-    .stagger {
-      opacity: 0;
-      animation: fadeInAnimation 0.3s ease-in-out forwards;
-    }
-    #rect-mask rect{
-      animation: slideInAnimation 1s ease-in-out forwards;
-    }
-    .lang-progress{
-      animation: growWidthAnimation 0.6s ease-in-out forwards;
-    }
-    
-
-          
-      /* Animations */
-      @keyframes scaleInAnimation {
-        from {
-          transform: translate(-5px, 5px) scale(0);
-        }
-        to {
-          transform: translate(-5px, 5px) scale(1);
-        }
-      }
-      @keyframes fadeInAnimation {
-        from {
-          opacity: 0;
-        }
-        to {
-          opacity: 1;
-        }
-      }
-    
-          
-        </style>
-
-        
-
-        <rect
-          data-testid="card-bg"
-          x="0.5"
-          y="0.5"
-          rx="4.5"
-          height="99%"
-          stroke="#e4e2e2"
-          width="319"
-          fill="#ffffff00"
-          stroke-opacity="1"
-        />
-
-        
-      <g
-        data-testid="card-title"
-        transform="translate(25, 35)"
-      >
-        <g transform="translate(0, 0)">
-      <text
-        x="0"
-        y="0"
-        class="header"
-        data-testid="header"
-      >Most Used Languages</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="342" height="186" viewBox="-5 -4 342 186" role="img">
+  <title>Top Languages</title>
+  <rect x=".5" y=".5" width="331" height="177" rx="16" fill="#faf9ff" stroke="#dad8f3"/>
+  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#484361" color="#8a81cd">
+    <text x="22" y="33" font-size="17" font-weight="600" fill="#60569e">Top Languages</text>
+    <path fill="#8a81cd" d="M301 16Q302 25 309 26Q302 27 301 36Q300 27 293 26Q300 25 301 16Z"/>
+    <circle cx="311" cy="18" r="2" fill="#e89eba"/>
+    <clipPath id="bar"><rect x="22" y="54" width="288" height="10" rx="5"/></clipPath>
+    <rect clip-path="url(#bar)" x="22.000" y="54" width="138.799" height="10" fill="#858cdd"/>
+    <g transform="translate(22 92)">
+      <circle cx="4" cy="-4" r="4" fill="#858cdd"/>
+      <text x="15" font-size="12">Python</text>
+      <text x="132" text-anchor="end" font-size="12">48.19%</text>
     </g>
-      </g>
-    
-
-        <g
-          data-testid="main-card-body"
-          transform="translate(0, 55)"
-        >
-          
-    <svg data-testid="lang-items" x="25">
-      
-  
-      <mask id="rect-mask">
-          <rect x="0" y="0" width="270" height="8" fill="white" rx="5"/>
-        </mask>
-        
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="0"
-          y="0"
-          width="130.12"
-          height="8"
-          fill="#3572A5"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="130.12"
-          y="0"
-          width="72.03"
-          height="8"
-          fill="#3178c6"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="202.15"
-          y="0"
-          width="60.51"
-          height="8"
-          fill="#41b883"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="262.66"
-          y="0"
-          width="16.36"
-          height="8"
-          fill="#663399"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="269.02000000000004"
-          y="0"
-          width="10.61"
-          height="8"
-          fill="#e34c26"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="269.63000000000005"
-          y="0"
-          width="10.37"
-          height="8"
-          fill="#384d54"
-        />
-      
-      
-    <g transform="translate(0, 25)">
-      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#3572A5" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 48.19%
-      </text>
+    <rect clip-path="url(#bar)" x="160.799" y="54" width="76.835" height="10" fill="#ed9db8"/>
+    <g transform="translate(22 121)">
+      <circle cx="4" cy="-4" r="4" fill="#ed9db8"/>
+      <text x="15" font-size="12">TypeScript</text>
+      <text x="132" text-anchor="end" font-size="12">26.68%</text>
     </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 26.68%
-      </text>
+    <rect clip-path="url(#bar)" x="237.633" y="54" width="64.542" height="10" fill="#76c7c5"/>
+    <g transform="translate(22 150)">
+      <circle cx="4" cy="-4" r="4" fill="#76c7c5"/>
+      <text x="15" font-size="12">Vue</text>
+      <text x="132" text-anchor="end" font-size="12">22.41%</text>
     </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#41b883" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue 22.41%
-      </text>
+    <rect clip-path="url(#bar)" x="302.176" y="54" width="6.779" height="10" fill="#bb92db"/>
+    <g transform="translate(178 92)">
+      <circle cx="4" cy="-4" r="4" fill="#bb92db"/>
+      <text x="15" font-size="12">CSS</text>
+      <text x="132" text-anchor="end" font-size="12">2.35%</text>
     </g>
-  </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
-    <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#663399" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 2.35%
-      </text>
+    <rect clip-path="url(#bar)" x="308.954" y="54" width="0.646" height="10" fill="#efb674"/>
+    <g transform="translate(178 121)">
+      <circle cx="4" cy="-4" r="4" fill="#efb674"/>
+      <text x="15" font-size="12">HTML</text>
+      <text x="132" text-anchor="end" font-size="12">0.22%</text>
     </g>
-  </g><g transform="translate(0, 25)">
-    <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#e34c26" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 0.22%
-      </text>
+    <rect clip-path="url(#bar)" x="309.600" y="54" width="0.400" height="10" fill="#8fbbea"/>
+    <g transform="translate(178 150)">
+      <circle cx="4" cy="-4" r="4" fill="#8fbbea"/>
+      <text x="15" font-size="12">Dockerfile</text>
+      <text x="132" text-anchor="end" font-size="12">0.14%</text>
     </g>
-  </g><g transform="translate(0, 50)">
-    <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#384d54" />
-      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Dockerfile 0.14%
-      </text>
-    </g>
-  </g></g>
-    </g>
-  
-    </svg>
-  
-        </g>
-      </svg>
-    
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="342" height="186" viewBox="-5 -4 342 186" role="img">
+  <title>GitHub Activity</title>
+  <rect x=".5" y=".5" width="331" height="177" rx="16" fill="#191929" stroke="#393957"/>
+  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#dddff5" color="#a79ee7">
+    <text x="22" y="33" font-size="17" font-weight="600" fill="#c8c2ff">GitHub Activity</text>
+    <path fill="#a79ee7" d="M301 16Q302 25 309 26Q302 27 301 36Q300 27 293 26Q300 25 301 16Z"/>
+    <circle cx="311" cy="18" r="2" fill="#e89eba"/>
+    <g transform="translate(22 55)">
+      <path d="M1 8H5M11 8H15M11 8a3 3 0 1 1-6 0 3 3 0 1 1 6 0" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="26" y="13">Commits · 365 days</text>
+      <text x="288" y="13" text-anchor="end" font-weight="600">845</text>
+    </g>
+    <g transform="translate(22 82)">
+      <path d="M3 5v6m5-8h3q2 0 2 2v6M10 1 8 3l2 2M5 3a2 2 0 1 1-4 0 2 2 0 1 1 4 0M5 13a2 2 0 1 1-4 0 2 2 0 1 1 4 0M15 13a2 2 0 1 1-4 0 2 2 0 1 1 4 0" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="26" y="13">Pull requests</text>
+      <text x="288" y="13" text-anchor="end" font-weight="600">33</text>
+    </g>
+    <g transform="translate(22 109)">
+      <path d="M14.5 8a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0M8 7.5v1" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="26" y="13">Issues</text>
+      <text x="288" y="13" text-anchor="end" font-weight="600">2</text>
+    </g>
+    <g transform="translate(22 136)">
+      <path d="M2 13V3q0-2 2-2h10v14H4a2 2 0 0 1 0-4h10M6 1v10" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="26" y="13">Public repositories</text>
+      <text x="288" y="13" text-anchor="end" font-weight="600">14</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 110" width="880" height="110">
+  <title>潮汐</title>
+  <defs>
+    <linearGradient id="evening" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#eaa1c5"/>
+      <stop offset=".48" stop-color="#a298e4"/>
+      <stop offset="1" stop-color="#83bfee"/>
+    </linearGradient>
+    <path id="fish" fill-rule="evenodd" d="M0 0h1v1h1v1h1v1h1V2h1V1h2V0h5v1h2v1h1v1h1v3h-1v1h-2v1H7V7H5V6H4V5H3v1H2v1H1v1H0V5h1V3H0zM12 3v2h2V3z"/>
+    <path id="star" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10Z"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .far {animation: tide 12s ease-in-out infinite alternate}
+      .mid {animation: tide 9s -6s ease-in-out infinite alternate-reverse}
+      .near {animation: tide 7s -3s ease-in-out infinite alternate}
+      .shoal {animation: swim 10s ease-in-out infinite alternate}
+      .flicker {animation: glint 3.5s ease-in-out infinite alternate}
+      .late {animation-delay: -2.5s}
+    }
+    @keyframes tide {from {transform:translate(-90px,3px)} to {transform:translate(90px,-3px)}}
+    @keyframes swim {
+      0% {transform:translate(-26px,2px)}
+      38% {transform:translate(-4px,-6px)}
+      75% {transform:translate(24px,2px)}
+      100% {transform:translate(33px,-2px)}
+    }
+    @keyframes glint {from {opacity:.25} to {opacity:1}}
+  </style>
+  <g fill="url(#evening)">
+    <path class="far" opacity=".21" d="M-120 62Q10 20 195 62T530 61T1000 56V120H-120Z"/>
+    <path class="mid" opacity=".32" d="M-120 69Q60 115 283 68T674 70T1000 65V120H-120Z"/>
+    <path class="near" opacity=".54" d="M-120 86Q35 54 212 86T565 83T1000 85V120H-120Z"/>
+  </g>
+  <g class="shoal">
+    <use href="#fish" transform="translate(580 31) scale(1.65)" fill="#828ad0"/>
+    <use href="#fish" transform="translate(546 24) scale(1.1)" fill="#b398d5"/>
+    <use href="#fish" transform="translate(519 42) scale(.85)" fill="#d68fb0"/>
+    <g fill="none" stroke="#98abde" stroke-width="1.65">
+      <circle cx="614" cy="28" r="2.1"/>
+      <circle cx="622" cy="17" r="4.1"/>
+    </g>
+  </g>
+  <g class="flicker" fill="#c494cc">
+    <use href="#star" x="194" y="34"/>
+    <use href="#star" transform="translate(753 48) scale(.62)"/>
+  </g>
+  <g class="flicker late" fill="#959edb">
+    <use href="#star" transform="translate(211 21) scale(.48)"/>
+    <use href="#star" transform="translate(373 36) scale(.54)"/>
+    <circle cx="143" cy="22" r="2"/>
+    <circle cx="778" cy="33" r="2"/>
+  </g>
+</svg>
