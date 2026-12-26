@@ -6,37 +6,37 @@
     <path fill="#a79ee7" d="M301 16Q302 25 309 26Q302 27 301 36Q300 27 293 26Q300 25 301 16Z"/>
     <circle cx="311" cy="18" r="2" fill="#e89eba"/>
     <clipPath id="bar"><rect x="22" y="54" width="288" height="10" rx="5"/></clipPath>
-    <rect clip-path="url(#bar)" x="22.000" y="54" width="138.799" height="10" fill="#858cdd"/>
+    <rect clip-path="url(#bar)" x="22.000" y="54" width="140.059" height="10" fill="#858cdd"/>
     <g transform="translate(22 92)">
       <circle cx="4" cy="-4" r="4" fill="#858cdd"/>
       <text x="15" font-size="12">Python</text>
-      <text x="132" text-anchor="end" font-size="12">48.19%</text>
+      <text x="132" text-anchor="end" font-size="12">48.63%</text>
     </g>
-    <rect clip-path="url(#bar)" x="160.799" y="54" width="76.835" height="10" fill="#ed9db8"/>
+    <rect clip-path="url(#bar)" x="162.059" y="54" width="76.186" height="10" fill="#ed9db8"/>
     <g transform="translate(22 121)">
       <circle cx="4" cy="-4" r="4" fill="#ed9db8"/>
       <text x="15" font-size="12">TypeScript</text>
-      <text x="132" text-anchor="end" font-size="12">26.68%</text>
+      <text x="132" text-anchor="end" font-size="12">26.45%</text>
     </g>
-    <rect clip-path="url(#bar)" x="237.633" y="54" width="64.542" height="10" fill="#76c7c5"/>
+    <rect clip-path="url(#bar)" x="238.245" y="54" width="63.997" height="10" fill="#76c7c5"/>
     <g transform="translate(22 150)">
       <circle cx="4" cy="-4" r="4" fill="#76c7c5"/>
       <text x="15" font-size="12">Vue</text>
-      <text x="132" text-anchor="end" font-size="12">22.41%</text>
+      <text x="132" text-anchor="end" font-size="12">22.22%</text>
     </g>
-    <rect clip-path="url(#bar)" x="302.176" y="54" width="6.779" height="10" fill="#bb92db"/>
+    <rect clip-path="url(#bar)" x="302.242" y="54" width="6.721" height="10" fill="#bb92db"/>
     <g transform="translate(178 92)">
       <circle cx="4" cy="-4" r="4" fill="#bb92db"/>
       <text x="15" font-size="12">CSS</text>
-      <text x="132" text-anchor="end" font-size="12">2.35%</text>
+      <text x="132" text-anchor="end" font-size="12">2.33%</text>
     </g>
-    <rect clip-path="url(#bar)" x="308.954" y="54" width="0.646" height="10" fill="#efb674"/>
+    <rect clip-path="url(#bar)" x="308.963" y="54" width="0.640" height="10" fill="#efb674"/>
     <g transform="translate(178 121)">
       <circle cx="4" cy="-4" r="4" fill="#efb674"/>
       <text x="15" font-size="12">HTML</text>
       <text x="132" text-anchor="end" font-size="12">0.22%</text>
     </g>
-    <rect clip-path="url(#bar)" x="309.600" y="54" width="0.400" height="10" fill="#8fbbea"/>
+    <rect clip-path="url(#bar)" x="309.604" y="54" width="0.396" height="10" fill="#8fbbea"/>
     <g transform="translate(178 150)">
       <circle cx="4" cy="-4" r="4" fill="#8fbbea"/>
       <text x="15" font-size="12">Dockerfile</text>
