@@ -16,7 +16,7 @@
 
 <p align="center">
   <b>
-    ただ_雑魚 desu... (´･ω･`)<br />
+    这里不是天才，不是疯子，ただ_雑魚 desu... (´･ω･`)<br />
     <sub>Software · AI Agents · Backend Architecture</sub>
   </b>
 </p>
