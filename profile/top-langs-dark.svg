@@ -6,41 +6,41 @@
     <path fill="#a79ee7" d="M301 16Q302 25 309 26Q302 27 301 36Q300 27 293 26Q300 25 301 16Z"/>
     <circle cx="311" cy="18" r="2" fill="#e89eba"/>
     <clipPath id="bar"><rect x="22" y="54" width="288" height="10" rx="5"/></clipPath>
-    <rect clip-path="url(#bar)" x="22.000" y="54" width="134.721" height="10" fill="#858cdd"/>
+    <rect clip-path="url(#bar)" x="22.000" y="54" width="111.718" height="10" fill="#858cdd"/>
     <g transform="translate(22 92)">
       <circle cx="4" cy="-4" r="4" fill="#858cdd"/>
       <text x="15" font-size="12">Python</text>
-      <text x="132" text-anchor="end" font-size="12">46.78%</text>
+      <text x="132" text-anchor="end" font-size="12">38.79%</text>
     </g>
-    <rect clip-path="url(#bar)" x="156.721" y="54" width="72.173" height="10" fill="#ed9db8"/>
+    <rect clip-path="url(#bar)" x="133.718" y="54" width="59.849" height="10" fill="#ed9db8"/>
     <g transform="translate(22 121)">
       <circle cx="4" cy="-4" r="4" fill="#ed9db8"/>
       <text x="15" font-size="12">TypeScript</text>
-      <text x="132" text-anchor="end" font-size="12">25.06%</text>
+      <text x="132" text-anchor="end" font-size="12">20.78%</text>
     </g>
-    <rect clip-path="url(#bar)" x="228.894" y="54" width="60.626" height="10" fill="#76c7c5"/>
+    <rect clip-path="url(#bar)" x="193.567" y="54" width="54.927" height="10" fill="#76c7c5"/>
     <g transform="translate(22 150)">
       <circle cx="4" cy="-4" r="4" fill="#76c7c5"/>
-      <text x="15" font-size="12">Vue</text>
-      <text x="132" text-anchor="end" font-size="12">21.05%</text>
+      <text x="15" font-size="12">JavaScript</text>
+      <text x="132" text-anchor="end" font-size="12">19.07%</text>
     </g>
-    <rect clip-path="url(#bar)" x="289.520" y="54" width="10.785" height="10" fill="#bb92db"/>
+    <rect clip-path="url(#bar)" x="248.494" y="54" width="50.274" height="10" fill="#bb92db"/>
     <g transform="translate(178 92)">
       <circle cx="4" cy="-4" r="4" fill="#bb92db"/>
-      <text x="15" font-size="12">JavaScript</text>
-      <text x="132" text-anchor="end" font-size="12">3.74%</text>
+      <text x="15" font-size="12">Vue</text>
+      <text x="132" text-anchor="end" font-size="12">17.46%</text>
     </g>
-    <rect clip-path="url(#bar)" x="300.305" y="54" width="8.348" height="10" fill="#efb674"/>
+    <rect clip-path="url(#bar)" x="298.768" y="54" width="8.654" height="10" fill="#efb674"/>
     <g transform="translate(178 121)">
       <circle cx="4" cy="-4" r="4" fill="#efb674"/>
       <text x="15" font-size="12">CSS</text>
-      <text x="132" text-anchor="end" font-size="12">2.90%</text>
+      <text x="132" text-anchor="end" font-size="12">3.00%</text>
     </g>
-    <rect clip-path="url(#bar)" x="308.653" y="54" width="1.347" height="10" fill="#8fbbea"/>
+    <rect clip-path="url(#bar)" x="307.421" y="54" width="2.579" height="10" fill="#8fbbea"/>
     <g transform="translate(178 150)">
       <circle cx="4" cy="-4" r="4" fill="#8fbbea"/>
       <text x="15" font-size="12">HTML</text>
-      <text x="132" text-anchor="end" font-size="12">0.47%</text>
+      <text x="132" text-anchor="end" font-size="12">0.90%</text>
     </g>
   </g>
 </svg>
